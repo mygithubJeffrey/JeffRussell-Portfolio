@@ -5,7 +5,7 @@ body {
 /* Navigation Bar */
 
 #home {
-  background-color:  #e26fbc;
+  background-color:  #6f7ae2;
   padding-bottom: 1cm;
   margin-left:-1cm;
   margin-right:-1cm;
@@ -36,17 +36,25 @@ body {
 }
 
 .profile_name {
-  float: left;
-  padding-left: 2cm;
-  /* Add the styles here */
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-left: 2cm;
+    float: left;
+}
+
+.profile_title {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 5px;
 }
 
 .profile_name .contact_info {
-  font-size: 15px;
-  font-style: italic;
-  display: flex;
-  align-items: center;
-  flex-direction: row;
+    font-size: 20px;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
 }
 
 .contact_info img {
@@ -62,7 +70,7 @@ h2 {
   font-size: 50px;
   text-align: center;
   float: left;
-  color: #7600bc;
+  color: #6f7ae2;
   margin: 30px;
   margin-left: 60px;
   margin-top: 40px;
@@ -86,23 +94,24 @@ h2 {
   display: flex;
 }
 
-/* About Me */
-
-.about-me {
-  display: flex;
-  align-items: center;
+#about-me {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
 }
 
 #about-me h1 {
-  font-size: 65px;
-  margin-top: 90px;
-  color: #7600bc;
+    font-size: 65px;
+    margin: 0 0 25px 0;
+    color: #6f7ae2;
 }
 
 #about-me p {
-  font-size: 25px;
-  color: rgb(128, 128, 128);
-  margin-top: -1cm;
+    font-size: 25px;
+    color: rgb(128, 128, 128);
+    margin: 0 0 20px 0;
+    line-height: 1.5;
 }
 
 .profile_image {
@@ -225,7 +234,7 @@ h2 {
   width: 48px;
   height: 48px;
   border-radius: 100%;
-  background-color: #7600bc;
+  background-color: #6f7ae2;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -256,8 +265,8 @@ h2 {
 
 .popup button {
   background-color: #fff;
-  border: 1px solid #7600bc;
-  color: #7600bc;
+  border: 1px solid #6f7ae2;
+  color: #6f7ae2;
   display: block;
   border-radius: 6px;
   text-align: center;
@@ -302,8 +311,8 @@ fieldset {
 
 button {
   background-color: #fff;
-  border: 1px solid #7600bc;
-  color: #7600bc;
+  border: 1px solid #6f7ae2;
+  color: #6f7ae2;
   display: block;
   border-radius: 6px;
   text-align: center;
@@ -322,3 +331,30 @@ button:hover {
   text-align: center;
   cursor: pointer;
 }
+#about-me {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+#developer-animation {
+    width: 350px;
+    height: 350px;
+    flex-shrink: 0;
+}
+
+#developer-animation svg {
+    width: 100%;
+    height: 100%;
+}
+
+.about-text {
+    flex: 1;
+}
+
+
+.about-text h1 img {
+    vertical-align: middle;
+}
+

@@ -1,26 +1,33 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Jane Doe - Portfolio</title>
+    <title>Jeff Russell - Portfolio</title>
     <link rel="stylesheet" href="./style.css"/>
     <script src="./script.js"></script>
   </head>
+
+  
   <body>
     <!-- Navigation Bar -->
     <nav>
+
       <div id="home">
         <div class="profile_name">
-          Jeff Russell
-          <div class="contact_info">
-            <img src="html_finalprojimages/envelope.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
-          jdoe@jeemail.com
-        </div>
-        <div style="clear:both;"></div>
-        <div class="contact_info">
-          <img src="html_finalprojimages/phone.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
-          +13456764598
 
-        </div>
+              <div class="profile_title">
+                    Jeff Russell
+              </div>
+
+              <div class="contact_info">
+                <img src="html_finalprojimages/envelope.png" alt="Email"/>
+                    jwr67guitar@gmail.com
+              </div>
+
+              <div class="contact_info">
+                <img src="html_finalprojimages/phone.png" alt="Phone"/>
+                          +1 239.236.6359
+              </div>
+
         </div>
         <div class="topdiv">
           <a class="topmenu" href="#about-me">About Me</a>
@@ -35,21 +42,42 @@
 
     <!-- About Me -->
     <section id="about-me" class="container">
-      <div>
-        <img src="https://miro.medium.com/max/1400/1*qdAW1TjCN57h1lbuuzvchg.gif" class="profile_image"/>
-      </div>
 
-      <div>
-          <h1>
-            Hi, I'm Jeff Russell! <img src="jacko-007-owl-10565317_1280.jpg" width="60px"/>
-          </h1>
-          <p>
-            I am a cross-platform full stack developer with 8 years of experience in both application and presentation layers. I work with both Microsoft.net and IBM Java.
-            I have worked on applications and microservices deployed on IBM Cloud. 
-            I am an avid user of IBM Watson Services and have worked on Watson Assistant, NLU, Sentiment analyzer to name a few. I have a great deal of real world business experience.
-          </p>
-      </div>
-    </section>
+    <!-- Animated developer illustration -->
+    <div id="developer-animation"></div>
+
+    <!-- Introduction text -->
+    <div class="about-text">
+        <h1>
+            Hi, I'm Jeff Russell!
+            <img src="html_finalprojimages/Headshot.png" width="60px"/>
+        </h1>
+        <p>
+            I'm an IT professional with a strong background in
+            technology, business operations, and problem-solving.
+            My experience spans IT systems management, technical
+            support, web technologies, and business process automation.
+        </p>
+
+        <p>
+            I'm currently expanding my software development skills,
+            working with Java, JavaScript, HTML, CSS, and C#/.NET.
+            I enjoy exploring how technology can be used to solve
+            practical problems, improve workflows, and build useful
+            applications.
+        </p>
+        
+        <p>
+            With a combination of hands-on IT experience and real-world
+            business knowledge, I bring a practical perspective to
+            software development. I'm always learning, experimenting,
+            and looking for opportunities to turn ideas into working
+            solutions.
+        </p>
+    </div>
+
+     </section>
+    
               
     <!-- Skills -->
     <section id="skills">
@@ -101,6 +129,7 @@
       <div style="clear:both;"></div>
 
         <div id="projects-container" class="projects-container">
+
           <div class="project-card">
             <h3>Weather Dashboard</h3>
             <ul>
@@ -179,5 +208,16 @@
       <h3>Thank you for your recommendation.</h3>
       <button onclick="showPopup(false)">Ok</button>
     </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+
+<script>
+    lottie.loadAnimation({
+        container: document.getElementById('developer-animation'),
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: 'html_finalprojimages/Programming.json'
+    });
+</script>
   </body>
 </html>
