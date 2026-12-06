@@ -29,3 +29,38 @@ function showPopup(bool) {
     document.getElementById('popup').style.visibility = 'hidden'
   }
 }
+let ticking = false;
+
+window.addEventListener("scroll", function() {
+
+    if (!ticking) {
+
+        requestAnimationFrame(function() {
+
+            // Get the elements
+            let developer = document.getElementById("developer-animation");
+            let aboutText = document.getElementById("about-text");
+
+            // Get vertical scroll position
+            let scrollPosition = window.scrollY;
+
+            // Calculate movement
+            let horizontalMovement = scrollPosition * -0.3;
+            let verticalMovement = scrollPosition * 0.2;
+
+            // Apply transformations
+            developer.style.transform =
+                `translate(${horizontalMovement}px, ${verticalMovement}px)`;
+
+            aboutText.style.transform =
+                `translate(${-horizontalMovement}px, ${verticalMovement}px)`;
+
+            ticking = false;
+
+        });
+
+        ticking = true;
+    }
+
+}, { passive: true });
+
